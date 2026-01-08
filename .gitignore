@@ -1,0 +1,7 @@
+# Ansible
+*.retry
+inventory.ini
+hosts.ini
+
+# Keep the example inventory
+!inventory.ini.example
